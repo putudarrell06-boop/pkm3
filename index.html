@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beranda • UPTD Puskesmas II Jembrana</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="assets/img/logo.png" type="image/png">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<header>
+  <img src="assets/img/logo.png" alt="Logo" style="height:60px;float:right">
+  <div class="brand">
+    <h1>UPTD Puskesmas II Jembrana</h1>
+    <p>“Bekerja Profesional dengan CINTA”</p>
+  </div>
+  <nav>
+    <a href="index.html">Beranda</a>
+    <a href="wilayah.html">Gambaran Wilayah</a>
+    <a href="about.html">Profil Puskesmas</a>
+    <a href="statistik.html">Statistik</a>
+    <a href="kontak.html">Kontak</a>
+  </nav>
+</header>
+<main>
+
+<section class="hero">
+  <h2>Selamat Datang</h2>
+  <p>Website resmi UPTD Puskesmas II Jembrana. Informasi profil, data wilayah, derajat kesehatan, indikator dan layanan tersedia di sini.</p>
+  <div class="kpi" id="kpi"></div>
+</section>
+<div class="grid grid-2" style="margin-top:16px">
+  <div class="card"><img src="assets/img/depan1.jpg" alt="Gedung Puskesmas" style="width:100%;border-radius:12px"></div>
+  <div class="card"><img src="assets/img/tenaga.jpg" alt="Tenaga Kesehatan" style="width:100%;border-radius:12px"></div>
+</div>
+
+<div class="grid grid-2" style="margin-top:16px">
+  <div class="card">
+    <h3>Distribusi Penduduk</h3>
+    <canvas id="chartPenduduk"></canvas>
+  </div>
+  <div class="card">
+    <h3>Kelompok Umur</h3>
+    <canvas id="chartAge"></canvas>
+  </div>
+</div>
+
+</main>
+<footer>
+  <p><img src="assets/img/logo.png" alt="Logo" style="height:32px;vertical-align:middle;margin-right:8px"> UPTD Puskesmas II Jembrana</p>
+  <p>&copy; 2024 • Yeh Kuning, Kecamatan Jembrana</p>
+</footer>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

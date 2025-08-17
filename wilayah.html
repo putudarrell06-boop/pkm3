@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gambaran Wilayah • UPTD Puskesmas II Jembrana</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="assets/img/logo.png" type="image/png">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<header>
+  <img src="assets/img/logo.png" alt="Logo" style="height:60px;float:right">
+  <div class="brand">
+    <h1>UPTD Puskesmas II Jembrana</h1>
+    <p>“Bekerja Profesional dengan CINTA”</p>
+  </div>
+  <nav>
+    <a href="index.html">Beranda</a>
+    <a href="wilayah.html">Gambaran Wilayah</a>
+    <a href="about.html">Profil Puskesmas</a>
+    <a href="statistik.html">Statistik</a>
+    <a href="kontak.html">Kontak</a>
+  </nav>
+</header>
+<main>
+
+<div class="card">
+  <h3>Data Penduduk per Desa/Kelurahan (2024)</h3>
+  <table class="table">
+    <thead><tr><th>No</th><th>Desa/Kelurahan</th><th>L</th><th>P</th><th>Total</th></tr></thead>
+    <tbody id="tblPenduduk"></tbody>
+    <tfoot><tr id="totalRow"></tr></tfoot>
+  </table>
+</div>
+
+
+<div class="grid grid-2">
+  <div class="card">
+    <h3>Keadaan Umum</h3>
+    <p>Wilayah kerja meliputi Kelurahan Sangkaragung, Desa Budeng, Desa Air Kuning, Desa Yeh Kuning, dan Desa Perancak. Total penduduk 18.439 jiwa (6.036 KK) dan luas wilayah 34,72 km².</p>
+    <span class="badge">Batas Wilayah</span>
+    <ul>
+      <li>Utara: Desa Dangintukadaya</li>
+      <li>Timur: Desa Mendoyo Dangin Tukad & Desa Delod Berawah</li>
+      <li>Selatan: Samudera Indonesia</li>
+      <li>Barat: Kelurahan Loloan Timur & Kelurahan Dauh Waru</li>
+    <li><a href="statistik.html">Statistik</a></li>
+      </ul>
+  </div>
+  <div class="card">
+    <h3>Data Penduduk per Desa/Kelurahan (2024)</h3>
+    <table class="table">
+      <thead><tr><th>No</th><th>Desa/Kelurahan</th><th>L</th><th>P</th><th>Total</th></tr></thead>
+      <tbody id="tblPenduduk"></tbody>
+      <tfoot><tr id="totalRow"></tr></tfoot>
+    </table>
+  </div>
+</div>
+<div class="grid grid-2" style="margin-top:16px">
+  <div class="card">
+    <h3>Pendidikan Penduduk</h3>
+    <canvas id="chartEdu"></canvas>
+  </div>
+  <div class="card">
+    <h3>Mata Pencaharian</h3>
+    <canvas id="chartEco"></canvas>
+  </div>
+</div>
+
+</main>
+<footer>
+  <p><img src="assets/img/logo.png" alt="Logo" style="height:32px;vertical-align:middle;margin-right:8px"> UPTD Puskesmas II Jembrana</p>
+  <p>&copy; 2024 • Yeh Kuning, Kecamatan Jembrana</p>
+</footer>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
